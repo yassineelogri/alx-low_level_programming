@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Language Avatar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>Interactive Sign Language Avatar</h1>
+        <p>
+          Tap one of the phrases below and watch the avatar respond with a simple
+          sign language inspired animation.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="avatar-section">
+        <div class="avatar-stage" aria-live="polite">
+          <div class="avatar" id="avatar" role="img" aria-label="Animated avatar demonstrating sign language">
+            <div class="head"></div>
+            <div class="body"></div>
+            <div class="arm left"></div>
+            <div class="arm right"></div>
+            <div class="hand left"></div>
+            <div class="hand right"></div>
+          </div>
+          <div class="caption">
+            <span id="caption-text">Tap a phrase to start!</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Available phrases">
+        <h2>Try a phrase</h2>
+        <div class="buttons">
+          <button class="phrase" data-animation="hello" data-message="Hello! 👋">
+            Hello
+          </button>
+          <button class="phrase" data-animation="thank-you" data-message="Thank you 🙏">
+            Thank you
+          </button>
+          <button class="phrase" data-animation="yes" data-message="Yes 👍">
+            Yes
+          </button>
+          <button class="phrase" data-animation="custom" data-message="You're amazing! 🌟">
+            You're amazing
+          </button>
+        </div>
+      </section>
+
+      <section class="info">
+        <h2>About this demo</h2>
+        <p>
+          This miniature prototype uses simple CSS animations to hint at the
+          motion for several American Sign Language inspired gestures. For
+          production work you would replace these with real 3D or video assets
+          validated by members of the Deaf community.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        Crafted with ❤️ to showcase how accessible interactions can feel more
+        human.
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
